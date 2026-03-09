@@ -1,0 +1,13 @@
+## Interface: 11306
+## Title: Will's AB Callouts
+
+## Notes: A simple button grid to improve communication in Arathi Basin.
+## Version: 1.2
+## Author: Lelivret
+## SavedVariables: WillsABCalloutsDB
+
+libs\LibStub\LibStub.lua
+libs\CallbackHandler-1.0\CallbackHandler-1.0.lua
+libs\LibDataBroker-1.1\LibDataBroker-1.1.lua
+libs\LibDBIcon-1.0\LibDBIcon-1.0.lua
+Wills_AB_Callouts.lua
